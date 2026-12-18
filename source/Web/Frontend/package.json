@@ -1,0 +1,40 @@
+{
+    "name": "frontend",
+    "version": "0.0.0",
+    "private": true,
+    "dependencies": {
+        "@angular/common": "22.3.4",
+        "@angular/compiler": "22.3.4",
+        "@angular/core": "22.3.4",
+        "@angular/forms": "22.3.4",
+        "@angular/platform-browser": "22.3.4",
+        "@angular/router": "22.3.4",
+        "rxjs": "7.8.2",
+        "uikit": "3.25.33"
+    },
+    "devDependencies": {
+        "@angular/build": "22.3.2",
+        "@angular/cli": "22.3.2",
+        "@angular/compiler-cli": "22.3.4",
+        "typescript": "6.0.3"
+    },
+    "browserslist": [
+        "last 1 Chrome version",
+        "last 1 Edge version",
+        "last 1 Firefox version",
+        "last 1 Safari version",
+        "not dead"
+    ],
+    "scripts": {
+        "update": "npx npm-check-updates -u",
+        "restore": "npm install",
+        "start": "ng serve",
+        "build": "ng build"
+    },
+    "allowScripts": {
+        "@parcel/watcher@2.6.0": true,
+        "esbuild@0.28.2": true,
+        "lmdb@3.5.9": true,
+        "msgpackr-extract@3.0.7": true
+    }
+}

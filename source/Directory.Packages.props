@@ -1,0 +1,23 @@
+<Project>
+    <PropertyGroup>
+        <EnablePackageVersionOverride>false</EnablePackageVersionOverride>
+        <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    </PropertyGroup>
+    <ItemGroup>
+        <PackageVersion Include="DotNetCore.AspNetCore" Version="22.1.0" />
+        <PackageVersion Include="DotNetCore.Domain" Version="22.1.0" />
+        <PackageVersion Include="DotNetCore.EntityFrameworkCore" Version="22.1.0" />
+        <PackageVersion Include="DotNetCore.IoC" Version="22.1.0" />
+        <PackageVersion Include="DotNetCore.Logging" Version="22.1.0" />
+        <PackageVersion Include="DotNetCore.Mediator" Version="22.1.0" />
+        <PackageVersion Include="DotNetCore.Objects" Version="22.1.0" />
+        <PackageVersion Include="DotNetCore.Security" Version="22.1.0" />
+        <PackageVersion Include="DotNetCore.Services" Version="22.1.0" />
+        <PackageVersion Include="Microsoft.AspNetCore.SpaProxy" Version="11.0.1" />
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="11.0.1" />
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.SqlServer" Version="11.0.1" />
+        <PackageVersion Include="Microsoft.EntityFrameworkCore.Tools" Version="11.0.1" />
+        <PackageVersion Include="Microsoft.Extensions.Localization" Version="11.0.1" />
+        <PackageVersion Include="System.Security.Cryptography.Pkcs" Version="11.0.1" />
+    </ItemGroup>
+</Project>
